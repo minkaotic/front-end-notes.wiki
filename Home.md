@@ -4,7 +4,7 @@
 ## Contents
 
 ### 📝 Markdown, styling and a11y
-- [HTML Notes](/minkaotic/front-end-notes/blob/master/notes/HTML-Notes.md)
+- [HTML Notes](https://github.com/minkaotic/front-end-notes/blob/master/notes/HTML-Notes.md)
 - [CSS Fundamentals](https://github.com/minkaotic/front-end-notes/blob/master/notes/CSS-Fundamentals.md)
 - [CSS Layout Techniques](https://github.com/minkaotic/front-end-notes/blob/master/notes/CSS-Layout-Techniques.md)
 - [SASS Notes](https://github.com/minkaotic/front-end-notes/blob/master/notes/SASS-Notes.md)
