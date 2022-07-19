@@ -12,7 +12,9 @@
 - [Using SVGs](https://github.com/minkaotic/front-end-notes/blob/master/notes/Using-SVGs.md)
 
 ### 🧡 Accessibility
-- 
+- [What is Web Accessibility, and why do we care?](https://github.com/minkaotic/front-end-notes/wiki/What-is-Web-Accessibility,-and-why-do-we-care%3F)
+- [Making sense of the WCAG guidelines](https://github.com/minkaotic/front-end-notes/wiki/Making-sense-of-the-WCAG-guidelines)
+- [Introduction to ARIA](https://github.com/minkaotic/front-end-notes/wiki/Introduction-to-ARIA)
 - [Deprecated] [Original accessibility notes](https://github.com/minkaotic/front-end-notes/blob/master/notes/Accessibility.md)
 
 ### 🧙 JavaScript & co.
