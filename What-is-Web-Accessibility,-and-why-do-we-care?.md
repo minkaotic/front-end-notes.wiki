@@ -1,5 +1,3 @@
-## What is web accessibility and why do we care?
-
 - **Goal:** Making websites accessible to the widest range of people possible
 - **20% of the population** has some form of disability, these may be:
 
