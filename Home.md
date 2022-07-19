@@ -3,14 +3,17 @@
 
 ## Contents
 
-### 📝 Markdown, styling and a11y
+### 📝 Markdown + styling
 - [HTML Notes](https://github.com/minkaotic/front-end-notes/blob/master/notes/HTML-Notes.md)
 - [CSS Fundamentals](https://github.com/minkaotic/front-end-notes/blob/master/notes/CSS-Fundamentals.md)
 - [CSS Layout Techniques](https://github.com/minkaotic/front-end-notes/blob/master/notes/CSS-Layout-Techniques.md)
 - [SASS Notes](https://github.com/minkaotic/front-end-notes/blob/master/notes/SASS-Notes.md)
 - [Bootstrap](https://github.com/minkaotic/front-end-notes/blob/master/notes/Bootstrap.md)
 - [Using SVGs](https://github.com/minkaotic/front-end-notes/blob/master/notes/Using-SVGs.md)
-- [Accessibility](https://github.com/minkaotic/front-end-notes/blob/master/notes/Accessibility.md)
+
+### 🧡 Accessibility
+- 
+- [Deprecated] [Original accessibility notes](https://github.com/minkaotic/front-end-notes/blob/master/notes/Accessibility.md)
 
 ### 🧙 JavaScript & co.
 - [JavaScript Syntax](https://github.com/minkaotic/front-end-notes/blob/master/notes/Javascript-Syntax.md)
