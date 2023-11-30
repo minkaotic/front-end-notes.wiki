@@ -12,9 +12,13 @@
 - [Using SVGs](https://github.com/minkaotic/front-end-notes/blob/master/notes/Using-SVGs.md)
 
 ### 🧡 Accessibility
-- [What is Web Accessibility, and why do we care?](https://github.com/minkaotic/front-end-notes/wiki/What-is-Web-Accessibility,-and-why-do-we-care%3F)
+- [What is Web Accessibility, and why should we care?](https://github.com/minkaotic/front-end-notes/wiki/What-is-Web-Accessibility,-and-why-do-we-care%3F)
 - [Making sense of the WCAG guidelines](https://github.com/minkaotic/front-end-notes/wiki/Making-sense-of-the-WCAG-guidelines)
-- [Introduction to ARIA](https://github.com/minkaotic/front-end-notes/wiki/Introduction-to-ARIA)
+- Semantic HTML:
+  - [Semantic HTML basics](https://github.com/minkaotic/front-end-notes/wiki/Semantic-HTML-basics) *(wip)*
+  - [Introduction to ARIA](https://github.com/minkaotic/front-end-notes/wiki/Introduction-to-ARIA)
+  - [HTML Outlines](https://github.com/minkaotic/front-end-notes/wiki/HTML-Outlines) *(wip)*
+- [Auditing Tools & Testing Strategies](https://github.com/minkaotic/front-end-notes/wiki/Auditing-Tools-&-Testing-Strategies) *(wip)*
 - [Deprecated] [Original accessibility notes](https://github.com/minkaotic/front-end-notes/blob/master/notes/Accessibility.md)
 
 ### 🧙 JavaScript & co.
